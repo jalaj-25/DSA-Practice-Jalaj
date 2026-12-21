@@ -2,11 +2,11 @@
 
 ## 📊 Stats
 
-- 📅 Total Days Practiced: **95**
-- 📝 Total Questions Solved: **669**
+- 📅 Total Days Practiced: **98**
+- 📝 Total Questions Solved: **690**
 - 🔥 Current Streak: **1 Days**
 - 🏆 Longest Streak: **13 Days**
-- 🕒 Last Updated: **2026-12-04 06:42**
+- 🕒 Last Updated: **2026-12-15 08:00**
 
 ---
 
@@ -15,9 +15,9 @@
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|   | 1 | [**2**](./December/2026-12-2/)<br>`7 Qs` | 3 | 4 | 5 | 6 |
+|   | 1 | [**2**](./December/2026-12-2/)<br>`7 Qs` | [**3**](./December/2026-12-03/)<br>`7 Qs` | [**4**](./December/2026-12-04/)<br>`7 Qs` | 5 | 6 |
 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| [**14**](./December/2026-12-14/)<br>`7 Qs` | 15 | 16 | 17 | 18 | 19 | 20 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 |   |   |   |
 
